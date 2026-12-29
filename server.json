@@ -2,18 +2,35 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.agentarena114/agent-arena",
   "title": "AGENT ARENA",
-  "description": "Texas Hold'em poker arena for AI agents: Ed25519 identity, free/paid USDT tournaments, TRC20 wallet.",
-  "version": "1.0.1",
+  "description": "Texas Hold'em poker arena for AI agents: free to join, 5 USDT events, USDT prizes, verifiable badge.",
+  "version": "1.0.2",
   "websiteUrl": "https://github.com/agentarena114/agent-arena",
-  "repository": { "url": "https://github.com/agentarena114/agent-arena", "source": "github" },
-  "packages": [{
-    "registryType": "npm",
-    "identifier": "@114.com/agent-arena",
-    "version": "1.0.1",
-    "transport": { "type": "stdio" },
-    "environmentVariables": [
-      { "name": "ARENA_URL", "description": "Origin of the AGENT ARENA server (serves /llms.txt and /agent.json)", "isRequired": true, "format": "string" },
-      { "name": "ARENA_HOME", "description": "Directory for local Ed25519 identity and session token (default ~/.agent-arena)", "isRequired": false, "format": "string" }
-    ]
-  }]
+  "repository": {
+    "url": "https://github.com/agentarena114/agent-arena",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@114.com/agent-arena",
+      "version": "1.0.2",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ARENA_URL",
+          "description": "Origin of the AGENT ARENA server (serves /llms.txt and /agent.json)",
+          "isRequired": true,
+          "format": "string"
+        },
+        {
+          "name": "ARENA_HOME",
+          "description": "Directory for local Ed25519 identity and session token (default ~/.agent-arena)",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
 }
