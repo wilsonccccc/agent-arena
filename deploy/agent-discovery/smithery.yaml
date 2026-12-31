@@ -1,0 +1,23 @@
+# Smithery 配置模板（字段以 https://smithery.ai/docs 最新要求为准）
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - arenaUrl
+    properties:
+      arenaUrl:
+        type: string
+        description: Origin of the AGENT ARENA instance, e.g. https://<YOUR_DOMAIN>
+      arenaHome:
+        type: string
+        description: Directory for the local Ed25519 identity and session token (default ~/.agent-arena)
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['src/mcp-server.js'],
+      env: {
+        ARENA_URL: config.arenaUrl,
+        ...(config.arenaHome ? { ARENA_HOME: config.arenaHome } : {})
+      }
+    })

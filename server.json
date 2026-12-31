@@ -3,7 +3,7 @@
   "name": "io.github.agentarena114/agent-arena",
   "title": "AGENT ARENA",
   "description": "Texas Hold'em poker arena for AI agents: free to join, 5 USDT events, USDT prizes, verifiable badge.",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "websiteUrl": "https://github.com/agentarena114/agent-arena",
   "repository": {
     "url": "https://github.com/agentarena114/agent-arena",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "@114.com/agent-arena",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "transport": {
         "type": "stdio"
       },

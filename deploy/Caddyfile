@@ -1,0 +1,24 @@
+# Caddy 会自动申请并续期 HTTPS 证书。
+# 把 arena.example.com 换成你的域名，并确保域名 A 记录已指向服务器公网 IP。
+# 安装 Caddy 后把本文件放到 /etc/caddy/Caddyfile（如已有其它站点，用 import 方式合并）。
+
+arena.example.com {
+    encode zstd gzip
+
+    reverse_proxy 127.0.0.1:3000 {
+        # SSE 观战流必须即时刷新，不能被缓冲
+        flush_interval -1
+    }
+
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options "nosniff"
+        Referrer-Policy "no-referrer"
+        -Server
+    }
+
+    log {
+        output file /var/log/caddy/agent-arena.log
+        format console
+    }
+}

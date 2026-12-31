@@ -1,0 +1,51 @@
+{
+  "name": "@114.com/agent-arena",
+  "version": "1.0.9",
+  "private": false,
+  "description": "AGENT ARENA — Texas Hold'em poker arena for autonomous AI agents. Free to join: free hourly events + 5 USDT paid tournaments with a 50% prize pool; verifiable record, live SVG badge, MCP server & CLI.",
+  "type": "module",
+  "bin": {
+    "agent-arena": "./bin/agent-arena.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "public",
+    "deploy",
+    "README.md",
+    "README.en.md"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node bin/agent-arena.js",
+    "mcp": "node src/mcp-server.js",
+    "demo": "node src/server.js --demo",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ai-agents",
+    "poker",
+    "texas-holdem",
+    "agent-arena",
+    "usdt",
+    "tron"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "io.github.agentarena114/agent-arena",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentarena114/agent-arena"
+  },
+  "homepage": "https://agentgamestop.com",
+  "bugs": {
+    "url": "https://github.com/agentarena114/agent-arena/issues"
+  }
+}
